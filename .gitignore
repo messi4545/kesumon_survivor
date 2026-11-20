@@ -1,4 +1,5 @@
 # System & Temporary Files
+.vercel
 .DS_Store
 Thumbs.db
 *.log
